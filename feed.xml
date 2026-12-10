@@ -6,6 +6,8 @@
     <language>ja</language>
     <link>https://mochimaru-hash.github.io/travel-news-podcast/feed.xml</link>
     <itunes:author>トラベル情報番組</itunes:author>
+    <itunes:image href="https://mochimaru-hash.github.io/travel-news-podcast/cover.jpg?v=3cca39f1"/>
+    <image><url>https://mochimaru-hash.github.io/travel-news-podcast/cover.jpg?v=3cca39f1</url><title>トラベル情報番組</title><link>https://mochimaru-hash.github.io/travel-news-podcast/feed.xml</link></image>
     <itunes:block>yes</itunes:block>
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News"><itunes:category text="Business News"/></itunes:category>
