@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
   <channel>
-    <title>トラベルニュース</title>
+    <title>トラベル情報番組</title>
     <description>ふるさと納税から宿泊市場まで、旅の動きを平日朝10分以内で伝える番組。</description>
     <language>ja</language>
     <link>https://mochimaru-hash.github.io/travel-news-podcast/feed.xml</link>
-    <itunes:author>トラベルニュース</itunes:author>
+    <itunes:author>トラベル情報番組</itunes:author>
     <itunes:block>yes</itunes:block>
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News"><itunes:category text="Business News"/></itunes:category>
     <item>
-      <title>12月10日（木）トラベルニュース</title>
+      <title>12月10日（木）トラベル情報番組</title>
       <description>大阪市、返礼品を約3,000品目に拡大　流出207億円に寄付16億円</description>
       <guid isPermaLink="false">travel-news-2026-12-10</guid>
       <pubDate>Thu, 10 Dec 2026 07:00:00 +0900</pubDate>
