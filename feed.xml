@@ -12,6 +12,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News"><itunes:category text="Business News"/></itunes:category>
     <item>
+      <title>12月11日（金）トラベル情報番組</title>
+      <description>ふるさと納税、旅行返礼品、OTA、宿泊市場の前日ニュース。</description>
+      <guid isPermaLink="false">travel-news-2026-12-11</guid>
+      <pubDate>Fri, 11 Dec 2026 07:00:00 +0900</pubDate>
+      <enclosure url="https://mochimaru-hash.github.io/travel-news-podcast/episodes/2026-12-11.mp3" length="2400384" type="audio/mpeg"/>
+      <itunes:duration>5:00</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>12月10日（木）トラベル情報番組</title>
       <description>大阪市、返礼品を約3,000品目に拡大　流出207億円に寄付16億円</description>
       <guid isPermaLink="false">travel-news-2026-12-10</guid>
