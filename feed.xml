@@ -12,6 +12,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News"><itunes:category text="Business News"/></itunes:category>
     <item>
+      <title>12月14日（月）トラベル情報番組</title>
+      <description>ふるさと納税、住民税特例控除に193万円の上限</description>
+      <guid isPermaLink="false">travel-news-2026-12-14</guid>
+      <pubDate>Mon, 14 Dec 2026 07:00:00 +0900</pubDate>
+      <enclosure url="https://mochimaru-hash.github.io/travel-news-podcast/episodes/2026-12-14.mp3" length="2290944" type="audio/mpeg"/>
+      <itunes:duration>4:46</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>12月11日（金）トラベル情報番組</title>
       <description>ふるさと納税、旅行返礼品、OTA、宿泊市場の前日ニュース。</description>
       <guid isPermaLink="false">travel-news-2026-12-11</guid>
