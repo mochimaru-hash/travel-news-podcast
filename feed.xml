@@ -12,6 +12,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News"><itunes:category text="Business News"/></itunes:category>
     <item>
+      <title>12月15日（火）トラベル情報番組</title>
+      <description>ふるさと納税の仲介手数料、2029年度までに3％上限へ</description>
+      <guid isPermaLink="false">travel-news-2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 07:00:00 +0900</pubDate>
+      <enclosure url="https://mochimaru-hash.github.io/travel-news-podcast/episodes/2026-12-15.mp3" length="2705472" type="audio/mpeg"/>
+      <itunes:duration>5:38</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>12月14日（月）トラベル情報番組</title>
       <description>ふるさと納税、住民税特例控除に193万円の上限</description>
       <guid isPermaLink="false">travel-news-2026-12-14</guid>
