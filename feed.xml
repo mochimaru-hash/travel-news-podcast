@@ -12,6 +12,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News"><itunes:category text="Business News"/></itunes:category>
     <item>
+      <title>12月24日（木）トラベル情報番組</title>
+      <description>ふるさと納税、旅行返礼品、OTA、宿泊市場の前日ニュース。</description>
+      <guid isPermaLink="false">travel-news-2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 07:00:00 +0900</pubDate>
+      <enclosure url="https://mochimaru-hash.github.io/travel-news-podcast/episodes/2026-12-24.mp3" length="2564544" type="audio/mpeg"/>
+      <itunes:duration>5:20</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>12月23日（水）トラベル情報番組</title>
       <description>ポータル手数料上限、3%は2029年10月以後</description>
       <guid isPermaLink="false">travel-news-2026-12-23</guid>
